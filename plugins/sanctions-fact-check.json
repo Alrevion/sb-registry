@@ -1,0 +1,25 @@
+{
+  "id": "sanctions-fact-check",
+  "name": "Sanctions Fact-Check Domain Card",
+  "type": "domain-card",
+  "version": "0.4.0",
+  "core": ">=0.4 <0.5",
+  "description": "Evidence rules for sanctions and compliance fact-checking: OFAC/EU/UK/UN primary-list hierarchy, cross-check requirements, allow_invariant=false, 90-day volatility.",
+  "repo": "https://github.com/Alrevion/second-brain-protocol",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": ["compliance", "sanctions", "fact-check", "watchlist", "domain-card"],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/second-brain-protocol/releases/download/v0.4.5/sb-pack-sanctions-fact-check.tar.gz",
+      "sha256": "de1f0d1890d7dcc456f808e292d9055323470ac4c0cdeea99defdebd1038fa43"
+    }
+  }
+}

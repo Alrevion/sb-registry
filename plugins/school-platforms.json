@@ -1,0 +1,25 @@
+{
+  "id": "school-platforms",
+  "name": "School Platforms Domain Card",
+  "type": "domain-card",
+  "version": "0.4.0",
+  "core": ">=0.4 <0.5",
+  "description": "Evidence rules for probing regional school platforms from parent/student accounts: L3 real probes, clone parameters, and volatile recheck policy.",
+  "repo": "https://github.com/Alrevion/second-brain-protocol",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": ["education", "edtech", "school", "qa", "domain-card"],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/second-brain-protocol/releases/download/v0.4.5/sb-pack-school-platforms.tar.gz",
+      "sha256": "fec0b8c567b8ee3df3af433d8dbd71f09733c3fd9e61dc97a7d9e784de202374"
+    }
+  }
+}

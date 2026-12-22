@@ -1,0 +1,25 @@
+{
+  "id": "experiment-engine",
+  "name": "Experiment Engine Domain Card",
+  "type": "domain-card",
+  "version": "0.4.0",
+  "core": ">=0.4 <0.5",
+  "description": "Domain card for solver/engine R&D: registry-first lookups, run-protocols, env_required contract, and failure-aware method ledgers.",
+  "repo": "https://github.com/Alrevion/second-brain-protocol",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": ["experiment", "solver", "optimization", "benchmark", "domain-card"],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/second-brain-protocol/releases/download/v0.4.5/sb-pack-experiment-engine.tar.gz",
+      "sha256": "76341a3cf41a4b35a51f04fe81c6dcdc9666dfd2dc46ac3bf4df47a8c030bcde"
+    }
+  }
+}

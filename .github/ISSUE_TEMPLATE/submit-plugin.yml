@@ -1,0 +1,82 @@
+name: Submit a plugin
+description: Add your SB plugin or pack to the official plugin registry (no Git required).
+title: "[Plugin]: "
+labels: ["plugin-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing a plugin! Fill in the fields below — maintainers and CI will verify the release and open/merge the `plugins/<id>.json` entry for you.
+
+  - type: input
+    id: plugin_id
+    attributes:
+      label: Plugin ID (lowercase, hyphens only)
+      placeholder: e.g. my-domain-pack
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: Public GitHub Repository URL
+      placeholder: https://github.com/you/sb-pack-example
+    validations:
+      required: true
+
+  - type: dropdown
+    id: plugin_type
+    attributes:
+      label: Plugin Type
+      options:
+        - domain-card
+        - verifier
+        - connector
+        - distiller
+        - intake
+        - retention
+        - retriever
+        - surface
+        - pack
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Release Tag / Version
+      placeholder: v0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: One-line Description
+      placeholder: What problem does this plugin solve for humans or AI agents?
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: SPDX License
+      placeholder: MIT, Apache-2.0, PolyForm-Noncommercial-1.0.0, ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: executes
+    attributes:
+      label: Does this plugin execute code (binaries/scripts)?
+      options:
+        - "false (declarative Markdown/JSON only)"
+        - "true (declares permissions in plugin.json)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tags
+    attributes:
+      label: Search Tags (comma-separated)
+      placeholder: math, finance, compliance, chemistry
