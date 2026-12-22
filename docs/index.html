@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://raw.githubusercontent.com;">
+  <title>SBP Plugin Registry — Second Brain Protocol</title>
+  <style>
+    :root { --bg:#0c0c0e; --card:#151518; --border:#27272c; --fg:#f4f4f5; --muted:#a1a1aa; --amber:#f59e0b; --teal:#2dd4bf; --danger:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+    main { max-width:960px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center; margin-bottom:24px; }
+    h1 { margin:0; font-size:24px; letter-spacing:-0.02em; }
+    h1 span { color:var(--amber); }
+    .sub { color:var(--muted); margin:4px 0 0; font-size:14px; }
+    .btn { background:var(--amber); color:#111; font-weight:600; text-decoration:none; padding:9px 14px; border-radius:8px; font-size:14px; }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px; }
+    input[type="search"], select { background:var(--card); color:var(--fg); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:14px; }
+    input[type="search"] { flex:1; min-width:220px; }
+    label.toggle { display:flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); cursor:pointer; padding:0 6px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+    .top { display:flex; justify-content:space-between; gap:8px; align-items:flex-start; }
+    .id { font-weight:650; font-size:16px; word-break:break-word; }
+    .badge { font-size:11px; padding:2px 7px; border-radius:999px; border:1px solid var(--border); color:var(--muted); white-space:nowrap; }
+    .badge.ver { border-color:var(--teal); color:var(--teal); }
+    .badge.warn { border-color:var(--danger); color:var(--danger); }
+    .desc { color:#d4d4d8; font-size:13.5px; margin:0; }
+    .meta { font-size:12px; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px; }
+    pre { margin:0; background:#09090b; border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:12px; overflow:auto; color:#e4e4e7; }
+    a { color:var(--teal); }
+    .empty { color:var(--muted); padding:28px; text-align:center; border:1px dashed var(--border); border-radius:12px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1><span>SBP</span> Plugin Registry</h1>
+      <p class="sub">Search plugins for Second Brain Protocol (CLI: <code>sb plugins search</code> · MCP: <code>find_plugin</code>).</p>
+    </div>
+    <a class="btn" href="https://github.com/Alrevion/sb-registry/issues/new?template=submit-plugin.yml">+ Submit a plugin</a>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search id, tags, description (e.g. math, compliance, tasks)...">
+    <select id="type">
+      <option value="">All types</option>
+      <option>domain-card</option>
+      <option>verifier</option>
+      <option>connector</option>
+      <option>distiller</option>
+      <option>intake</option>
+      <option>surface</option>
+      <option>pack</option>
+      <option>community</option>
+    </select>
+    <label class="toggle"><input id="noExec" type="checkbox"> Non-executing only</label>
+    <label class="toggle"><input id="community" type="checkbox"> Include unverified topic repos</label>
+  </div>
+
+  <p id="stats" class="sub" style="margin-bottom:14px;">Loading catalog…</p>
+  <div id="grid" class="grid"></div>
+</main>
+<script>
+const CURATED_URL = "https://raw.githubusercontent.com/Alrevion/sb-registry/main/index.json";
+const DISCOVERED_URL = "https://raw.githubusercontent.com/Alrevion/sb-registry/main/discovered.json";
+let curated = [], discovered = [];
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+}
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const type = document.getElementById("type").value;
+  const noExec = document.getElementById("noExec").checked;
+  const incComm = document.getElementById("community").checked;
+
+  const list = incComm ? curated.concat(discovered) : curated;
+  const filtered = list.filter(p => {
+    if (type && p.type !== type) return false;
+    if (noExec && p.executes) return false;
+    if (!q) return true;
+    const hay = [p.id, p.name, p.description, p.author, p.type, ...(p.tags || [])].join(" ").toLowerCase();
+    return q.split(/\s+/).every(t => hay.includes(t));
+  });
+
+  document.getElementById("stats").textContent =
+    `${filtered.length} shown · ${curated.length} curated` + (incComm ? ` + ${discovered.length} unverified community repos` : "");
+
+  const grid = document.getElementById("grid");
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="empty">No matching plugins. Try another query or submit one!</div>`;
+    return;
+  }
+  grid.innerHTML = filtered.map(p => {
+    const verBadge = p.verified ? `<span class="badge ver">verified</span>` : `<span class="badge warn">unverified</span>`;
+    const execBadge = p.executes ? `<span class="badge warn">executes</span>` : `<span class="badge">declarative</span>`;
+    const installCmd = p.verified ? `sb install ${p.id}` : `# Inspect repo first (unverified)\n# ${p.repo}`;
+    return `<article class="card">
+      <div class="top">
+        <div class="id">${esc(p.id)}</div>
+        <div style="display:flex;gap:5px;">${verBadge}${execBadge}</div>
+      </div>
+      <p class="desc">${esc(p.description)}</p>
+      <div class="meta">
+        <span>${esc(p.type)}</span>
+        <span>v${esc(p.version)}</span>
+        <span>${esc(p.license)}</span>
+        <a href="${esc(p.repo)}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <pre><code>${esc(installCmd)}</code></pre>
+    </article>`;
+  }).join("");
+}
+
+async function init() {
+  try {
+    const c = await fetch(CURATED_URL).then(r => r.json());
+    curated = c.plugins || [];
+  } catch (e) {
+    document.getElementById("stats").textContent = "Failed to load index.json";
+  }
+  try {
+    const d = await fetch(DISCOVERED_URL).then(r => r.json());
+    discovered = d.plugins || [];
+  } catch (_) {}
+  render();
+}
+
+for (const id of ["q", "type", "noExec", "community"]) {
+  document.getElementById(id).addEventListener("input", render);
+  document.getElementById(id).addEventListener("change", render);
+}
+init();
+</script>
+</body>
+</html>
