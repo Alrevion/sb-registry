@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-periodic",
   "name": "sb-pack-periodic",
   "type": "distiller",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Daily, weekly, and monthly event sharding plus synthesis templates for periodic reviews.",
+  "description": "Шаблоны ежедневных, еженедельных и месячных заметок и сводок для event; черновики сводок сначала попадают в staging.",
   "repo": "https://github.com/Alrevion/sb-pack-periodic",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.0/sb-pack-periodic.tar.gz",
-      "sha256": "21e6d3ad811e9e65f77d80bb5a184e7eddff4466e8fc268a6008701abdff7a2c"
+      "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.2/sb-pack-periodic.tar.gz",
+      "sha256": "b3e6386e0e0381d3468558b8746c960709e66f9ec1fe46036251323c1595e1c6"
     }
   }
 }

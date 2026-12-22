@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-review",
   "name": "sb-pack-review",
   "type": "retention",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Retention rules and recheck queue projections for volatile atoms and stale seeds.",
+  "description": "Правила и Markdown-очередь повторной проверки volatile-атомов и старых seed; без автоматического удаления.",
   "repo": "https://github.com/Alrevion/sb-pack-review",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.0/sb-pack-review.tar.gz",
-      "sha256": "2d1143cef8461c27e565899a38ef4005532ee463ee4da4160e80bf51b2e5cb56"
+      "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.2/sb-pack-review.tar.gz",
+      "sha256": "e8bb8b909f0cad285001c74f2155d2b25fa78e37ab1f207820561a138fca82b0"
     }
   }
 }

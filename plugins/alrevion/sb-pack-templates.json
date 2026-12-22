@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-templates",
   "name": "sb-pack-templates",
   "type": "surface",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Sparse Markdown templates for meeting, research, ADR, postmortem, and experiment notes.",
+  "description": "Markdown-шаблоны для встреч, исследований, ADR, постмортемов и экспериментов.",
   "repo": "https://github.com/Alrevion/sb-pack-templates",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-templates/releases/download/v0.1.0/sb-pack-templates.tar.gz",
-      "sha256": "d2392e9a762149b23d411ab3f2d72bf610aac545299499e611d03915ac93751a"
+      "url": "https://github.com/Alrevion/sb-pack-templates/releases/download/v0.1.2/sb-pack-templates.tar.gz",
+      "sha256": "ea8d3e78708ca2e6507130ee339eba8dea5611d815eba736fdb6475ce4e59c45"
     }
   }
 }

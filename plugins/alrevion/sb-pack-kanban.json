@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-kanban",
   "name": "sb-pack-kanban",
   "type": "surface",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Markdown Kanban projections for deal and commitment status boards.",
+  "description": "Markdown-доски для deal и commitment: open/won/lost/paused и сроки; без автоматической синхронизации.",
   "repo": "https://github.com/Alrevion/sb-pack-kanban",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.0/sb-pack-kanban.tar.gz",
-      "sha256": "9bd1a76285b368d97e0951c25b451d3ea8a4eba3efeaa714526e05e68ee69d04"
+      "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.2/sb-pack-kanban.tar.gz",
+      "sha256": "ee06ded97a819e622a61aa934d9e90129c94194ea5c03b36c43a8ecc9bf6ab85"
     }
   }
 }

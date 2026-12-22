@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-tasks",
   "name": "sb-pack-tasks",
   "type": "surface",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Markdown projections for open, due-soon, and overdue commitment atoms grouped by domain.",
+  "description": "Markdown-представления открытых, ближайших и просроченных обязательств commitment по доменам; без автоматических записей.",
   "repo": "https://github.com/Alrevion/sb-pack-tasks",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-tasks/releases/download/v0.1.0/sb-pack-tasks.tar.gz",
-      "sha256": "a5d7b413a5600d87ade136ee3f07470356347f618cdf5ad01c995d6df6e75d7c"
+      "url": "https://github.com/Alrevion/sb-pack-tasks/releases/download/v0.1.2/sb-pack-tasks.tar.gz",
+      "sha256": "c6d9f2c241abe70d0edd0f95ec52dc3a433564abfa68b0dc7a3051c567a7bd2c"
     }
   }
 }

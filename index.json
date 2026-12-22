@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:19:59Z",
+  "generated_at": "2026-12-22T16:55:59Z",
   "count": 11,
   "plugins": [
     {
       "id": "alrevion/sb-pack-intake-clipper",
       "name": "sb-intake-clipper",
       "type": "intake",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Raw-first intake for clipped pages and notes with local-only or no extraction.",
+      "description": "Raw-first intake для исходных клипов и заметок: raw/<domain>/ и staging; без облачной обработки.",
       "repo": "https://github.com/Alrevion/sb-pack-intake-clipper",
       "executes": false,
       "permissions": {
@@ -29,8 +29,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.0/sb-pack-intake-clipper.tar.gz",
-          "sha256": "5efedc025ed5eb6be782efa3ee5b26dce9a5c01ffcf7276a06c83bac09b49dd1"
+          "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.2/sb-pack-intake-clipper.tar.gz",
+          "sha256": "6d1dcc13c494da174756605b2107d95f94a1cd977c3c282b711de4453f775ff8"
         }
       }
     },
@@ -38,9 +38,9 @@
       "id": "alrevion/sb-pack-kanban",
       "name": "sb-pack-kanban",
       "type": "surface",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Markdown Kanban projections for deal and commitment status boards.",
+      "description": "Markdown-доски для deal и commitment: open/won/lost/paused и сроки; без автоматической синхронизации.",
       "repo": "https://github.com/Alrevion/sb-pack-kanban",
       "executes": false,
       "permissions": {
@@ -57,8 +57,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.0/sb-pack-kanban.tar.gz",
-          "sha256": "9bd1a76285b368d97e0951c25b451d3ea8a4eba3efeaa714526e05e68ee69d04"
+          "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.2/sb-pack-kanban.tar.gz",
+          "sha256": "ee06ded97a819e622a61aa934d9e90129c94194ea5c03b36c43a8ecc9bf6ab85"
         }
       }
     },
@@ -66,9 +66,9 @@
       "id": "alrevion/sb-pack-periodic",
       "name": "sb-pack-periodic",
       "type": "distiller",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Daily, weekly, and monthly event sharding plus synthesis templates for periodic reviews.",
+      "description": "Шаблоны ежедневных, еженедельных и месячных заметок и сводок для event; черновики сводок сначала попадают в staging.",
       "repo": "https://github.com/Alrevion/sb-pack-periodic",
       "executes": false,
       "permissions": {
@@ -85,8 +85,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.0/sb-pack-periodic.tar.gz",
-          "sha256": "21e6d3ad811e9e65f77d80bb5a184e7eddff4466e8fc268a6008701abdff7a2c"
+          "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.2/sb-pack-periodic.tar.gz",
+          "sha256": "b3e6386e0e0381d3468558b8746c960709e66f9ec1fe46036251323c1595e1c6"
         }
       }
     },
@@ -94,9 +94,9 @@
       "id": "alrevion/sb-pack-review",
       "name": "sb-pack-review",
       "type": "retention",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Retention rules and recheck queue projections for volatile atoms and stale seeds.",
+      "description": "Правила и Markdown-очередь повторной проверки volatile-атомов и старых seed; без автоматического удаления.",
       "repo": "https://github.com/Alrevion/sb-pack-review",
       "executes": false,
       "permissions": {
@@ -113,8 +113,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.0/sb-pack-review.tar.gz",
-          "sha256": "2d1143cef8461c27e565899a38ef4005532ee463ee4da4160e80bf51b2e5cb56"
+          "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.2/sb-pack-review.tar.gz",
+          "sha256": "e8bb8b909f0cad285001c74f2155d2b25fa78e37ab1f207820561a138fca82b0"
         }
       }
     },
@@ -122,9 +122,9 @@
       "id": "alrevion/sb-pack-tasks",
       "name": "sb-pack-tasks",
       "type": "surface",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Markdown projections for open, due-soon, and overdue commitment atoms grouped by domain.",
+      "description": "Markdown-представления открытых, ближайших и просроченных обязательств commitment по доменам; без автоматических записей.",
       "repo": "https://github.com/Alrevion/sb-pack-tasks",
       "executes": false,
       "permissions": {
@@ -141,8 +141,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-tasks/releases/download/v0.1.0/sb-pack-tasks.tar.gz",
-          "sha256": "a5d7b413a5600d87ade136ee3f07470356347f618cdf5ad01c995d6df6e75d7c"
+          "url": "https://github.com/Alrevion/sb-pack-tasks/releases/download/v0.1.2/sb-pack-tasks.tar.gz",
+          "sha256": "c6d9f2c241abe70d0edd0f95ec52dc3a433564abfa68b0dc7a3051c567a7bd2c"
         }
       }
     },
@@ -150,9 +150,9 @@
       "id": "alrevion/sb-pack-templates",
       "name": "sb-pack-templates",
       "type": "surface",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Sparse Markdown templates for meeting, research, ADR, postmortem, and experiment notes.",
+      "description": "Markdown-шаблоны для встреч, исследований, ADR, постмортемов и экспериментов.",
       "repo": "https://github.com/Alrevion/sb-pack-templates",
       "executes": false,
       "permissions": {
@@ -169,8 +169,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-templates/releases/download/v0.1.0/sb-pack-templates.tar.gz",
-          "sha256": "d2392e9a762149b23d411ab3f2d72bf610aac545299499e611d03915ac93751a"
+          "url": "https://github.com/Alrevion/sb-pack-templates/releases/download/v0.1.2/sb-pack-templates.tar.gz",
+          "sha256": "ea8d3e78708ca2e6507130ee339eba8dea5611d815eba736fdb6475ce4e59c45"
         }
       }
     },
@@ -178,9 +178,9 @@
       "id": "alrevion/sb-pack-views",
       "name": "sb-pack-views",
       "type": "surface",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "core": ">=0.4 <0.5",
-      "description": "Declarative Markdown and FTS5 views over memory and registry without arbitrary JavaScript.",
+      "description": "Декларативные Markdown-представления и примеры фильтров для memory и registry через sb search; без JavaScript.",
       "repo": "https://github.com/Alrevion/sb-pack-views",
       "executes": false,
       "permissions": {
@@ -197,8 +197,8 @@
       "verified": true,
       "downloads": {
         "any": {
-          "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.0/sb-pack-views.tar.gz",
-          "sha256": "9496bff5d7d02a853ec5c4d82f294ed5b092d03f8e553e14f5bc77cf2d208fff"
+          "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.2/sb-pack-views.tar.gz",
+          "sha256": "375ab50ecfe25a5224f2ff2820a86f3a0a057324be2b59f578b291eb0798303f"
         }
       }
     },

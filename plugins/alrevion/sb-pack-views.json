@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-views",
   "name": "sb-pack-views",
   "type": "surface",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "core": ">=0.4 <0.5",
-  "description": "Declarative Markdown and FTS5 views over memory and registry without arbitrary JavaScript.",
+  "description": "Декларативные Markdown-представления и примеры фильтров для memory и registry через sb search; без JavaScript.",
   "repo": "https://github.com/Alrevion/sb-pack-views",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.0/sb-pack-views.tar.gz",
-      "sha256": "9496bff5d7d02a853ec5c4d82f294ed5b092d03f8e553e14f5bc77cf2d208fff"
+      "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.2/sb-pack-views.tar.gz",
+      "sha256": "375ab50ecfe25a5224f2ff2820a86f3a0a057324be2b59f578b291eb0798303f"
     }
   }
 }
