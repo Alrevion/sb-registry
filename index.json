@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:19:40Z",
-  "count": 4,
+  "generated_at": "2026-12-22T16:19:59Z",
+  "count": 11,
   "plugins": [
     {
       "id": "alrevion/sb-pack-intake-clipper",
@@ -9,7 +9,7 @@
       "type": "intake",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "  w-                                         w         -   y        x        .",
+      "description": "Raw-first intake for clipped pages and notes with local-only or no extraction.",
       "repo": "https://github.com/Alrevion/sb-pack-intake-clipper",
       "executes": false,
       "permissions": {
@@ -40,7 +40,7 @@
       "type": "surface",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "      w                                                          .",
+      "description": "Markdown Kanban projections for deal and commitment status boards.",
       "repo": "https://github.com/Alrevion/sb-pack-kanban",
       "executes": false,
       "permissions": {
@@ -68,7 +68,7 @@
       "type": "distiller",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "    y, w    y,           y  v                   y                                 v  w .",
+      "description": "Daily, weekly, and monthly event sharding plus synthesis templates for periodic reviews.",
       "repo": "https://github.com/Alrevion/sb-pack-periodic",
       "executes": false,
       "permissions": {
@@ -96,7 +96,7 @@
       "type": "retention",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "                                                  v                             .",
+      "description": "Retention rules and recheck queue projections for volatile atoms and stale seeds.",
       "repo": "https://github.com/Alrevion/sb-pack-review",
       "executes": false,
       "permissions": {
@@ -124,7 +124,7 @@
       "type": "surface",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "      w                      ,    -    ,      v                                y       .",
+      "description": "Markdown projections for open, due-soon, and overdue commitment atoms grouped by domain.",
       "repo": "https://github.com/Alrevion/sb-pack-tasks",
       "executes": false,
       "permissions": {
@@ -152,7 +152,7 @@
       "type": "surface",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "             w                       ,         ,    ,           ,      x              .",
+      "description": "Sparse Markdown templates for meeting, research, ADR, postmortem, and experiment notes.",
       "repo": "https://github.com/Alrevion/sb-pack-templates",
       "executes": false,
       "permissions": {
@@ -180,7 +180,7 @@
       "type": "surface",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "         v        w           v  w   v        y            y w               y   v       .",
+      "description": "Declarative Markdown and FTS5 views over memory and registry without arbitrary JavaScript.",
       "repo": "https://github.com/Alrevion/sb-pack-views",
       "executes": false,
       "permissions": {
