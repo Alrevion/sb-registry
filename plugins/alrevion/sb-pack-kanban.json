@@ -1,0 +1,28 @@
+{
+  "id": "alrevion/sb-pack-kanban",
+  "name": "sb-pack-kanban",
+  "type": "surface",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Markdown Kanban projections for deal and commitment status boards.",
+  "repo": "https://github.com/Alrevion/sb-pack-kanban",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": [
+    "sb-pack-kanban",
+    "sbp"
+  ],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.0/sb-pack-kanban.tar.gz",
+      "sha256": "9bd1a76285b368d97e0951c25b451d3ea8a4eba3efeaa714526e05e68ee69d04"
+    }
+  }
+}

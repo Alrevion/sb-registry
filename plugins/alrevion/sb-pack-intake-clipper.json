@@ -1,0 +1,31 @@
+{
+  "id": "alrevion/sb-pack-intake-clipper",
+  "name": "sb-intake-clipper",
+  "type": "intake",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Raw-first intake for clipped pages and notes with local-only or no extraction.",
+  "repo": "https://github.com/Alrevion/sb-pack-intake-clipper",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": [
+      "raw/",
+      "staging/"
+    ]
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": [
+    "sb-pack-intake-clipper",
+    "sbp"
+  ],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.0/sb-pack-intake-clipper.tar.gz",
+      "sha256": "5efedc025ed5eb6be782efa3ee5b26dce9a5c01ffcf7276a06c83bac09b49dd1"
+    }
+  }
+}

@@ -1,8 +1,207 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:48:32Z",
-  "count": 4,
+  "generated_at": "2026-12-22T16:16:21Z",
+  "count": 11,
   "plugins": [
+    {
+      "id": "alrevion/sb-pack-intake-clipper",
+      "name": "sb-intake-clipper",
+      "type": "intake",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "  w-                                         w         -   y        x        .",
+      "repo": "https://github.com/Alrevion/sb-pack-intake-clipper",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": [
+          "raw/",
+          "staging/"
+        ]
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-intake-clipper",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.0/sb-pack-intake-clipper.tar.gz",
+          "sha256": "5efedc025ed5eb6be782efa3ee5b26dce9a5c01ffcf7276a06c83bac09b49dd1"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-kanban",
+      "name": "sb-pack-kanban",
+      "type": "surface",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "      w                                                          .",
+      "repo": "https://github.com/Alrevion/sb-pack-kanban",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-kanban",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-kanban/releases/download/v0.1.0/sb-pack-kanban.tar.gz",
+          "sha256": "9bd1a76285b368d97e0951c25b451d3ea8a4eba3efeaa714526e05e68ee69d04"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-periodic",
+      "name": "sb-pack-periodic",
+      "type": "distiller",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "    y, w    y,           y  v                   y                                 v  w .",
+      "repo": "https://github.com/Alrevion/sb-pack-periodic",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-periodic",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.0/sb-pack-periodic.tar.gz",
+          "sha256": "21e6d3ad811e9e65f77d80bb5a184e7eddff4466e8fc268a6008701abdff7a2c"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-review",
+      "name": "sb-pack-review",
+      "type": "retention",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "                                                  v                             .",
+      "repo": "https://github.com/Alrevion/sb-pack-review",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-review",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.0/sb-pack-review.tar.gz",
+          "sha256": "2d1143cef8461c27e565899a38ef4005532ee463ee4da4160e80bf51b2e5cb56"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-tasks",
+      "name": "sb-pack-tasks",
+      "type": "surface",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "      w                      ,    -    ,      v                                y       .",
+      "repo": "https://github.com/Alrevion/sb-pack-tasks",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-tasks",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-tasks/releases/download/v0.1.0/sb-pack-tasks.tar.gz",
+          "sha256": "a5d7b413a5600d87ade136ee3f07470356347f618cdf5ad01c995d6df6e75d7c"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-templates",
+      "name": "sb-pack-templates",
+      "type": "surface",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "             w                       ,         ,    ,           ,      x              .",
+      "repo": "https://github.com/Alrevion/sb-pack-templates",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-templates",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-templates/releases/download/v0.1.0/sb-pack-templates.tar.gz",
+          "sha256": "d2392e9a762149b23d411ab3f2d72bf610aac545299499e611d03915ac93751a"
+        }
+      }
+    },
+    {
+      "id": "alrevion/sb-pack-views",
+      "name": "sb-pack-views",
+      "type": "surface",
+      "version": "0.1.0",
+      "core": ">=0.4 <0.5",
+      "description": "         v        w           v  w   v        y            y w               y   v       .",
+      "repo": "https://github.com/Alrevion/sb-pack-views",
+      "executes": false,
+      "permissions": {
+        "network": false,
+        "shell": false,
+        "paths": []
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "author": "Alrevion",
+      "tags": [
+        "sb-pack-views",
+        "sbp"
+      ],
+      "verified": true,
+      "downloads": {
+        "any": {
+          "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.0/sb-pack-views.tar.gz",
+          "sha256": "9496bff5d7d02a853ec5c4d82f294ed5b092d03f8e553e14f5bc77cf2d208fff"
+        }
+      }
+    },
     {
       "id": "experiment-engine",
       "name": "Experiment Engine Domain Card",

@@ -1,0 +1,28 @@
+{
+  "id": "alrevion/sb-pack-periodic",
+  "name": "sb-pack-periodic",
+  "type": "distiller",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Daily, weekly, and monthly event sharding plus synthesis templates for periodic reviews.",
+  "repo": "https://github.com/Alrevion/sb-pack-periodic",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "tags": [
+    "sb-pack-periodic",
+    "sbp"
+  ],
+  "verified": true,
+  "downloads": {
+    "any": {
+      "url": "https://github.com/Alrevion/sb-pack-periodic/releases/download/v0.1.0/sb-pack-periodic.tar.gz",
+      "sha256": "21e6d3ad811e9e65f77d80bb5a184e7eddff4466e8fc268a6008701abdff7a2c"
+    }
+  }
+}
