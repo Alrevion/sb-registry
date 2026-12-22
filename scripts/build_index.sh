@@ -100,7 +100,7 @@ for f in "${files[@]}"; do
 
   echo "ok   $f"
   jq '
-    .description = ((.description // "") | gsub("[\\u0000-\\u001f\\u007f]"; " ") | .[0:240])
+    .description = (((.description // "") | explode | map(if . < 32 or . == 127 then 32 else . end) | implode) | .[0:240])
   ' "$f" >> "$tmp_list"
   printf '\n' >> "$tmp_list"
 done

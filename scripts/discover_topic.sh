@@ -29,7 +29,7 @@ printf '%s' "$raw" | jq --arg ts "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '
         type: "community",
         version: "0.0.0",
         core: "unknown",
-        description: (((.description // "No description provided.") | gsub("[\\u0000-\\u001f\\u007f]"; " ")) | .[0:180]),
+        description: (((.description // "No description provided.") | explode | map(if . < 32 or . == 127 then 32 else . end) | implode) | .[0:180]),
         repo: .html_url,
         executes: true,
         permissions: {},

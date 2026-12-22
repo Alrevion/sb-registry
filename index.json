@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:16:40Z",
-  "count": 11,
+  "generated_at": "2026-12-22T16:19:40Z",
+  "count": 4,
   "plugins": [
     {
       "id": "alrevion/sb-pack-intake-clipper",
@@ -208,7 +208,7 @@
       "type": "domain-card",
       "version": "0.4.0",
       "core": ">=0.4 <0.5",
-      "description": "                   v  /        &          y-             ,    -         ,   v                  ,            - w                  .",
+      "description": "Domain card for solver/engine R&D: registry-first lookups, run-protocols, env_required contract, and failure-aware method ledgers.",
       "repo": "https://github.com/Alrevion/second-brain-protocol",
       "executes": false,
       "permissions": {
@@ -239,7 +239,7 @@
       "type": "verifier",
       "version": "0.1.0",
       "core": ">=0.4 <0.5",
-      "description": "    -     v                                              w                ,                    y   ,                   ,              ,        -             (                .           ).",
+      "description": "Pure-Rust verifier for mathematical formulas: AST parser with column hints, SI dimensional analysis, domain constraints, numeric tests, and SHA-256 receipts (bundles research.json schema).",
       "repo": "https://github.com/Alrevion/sb-verifier-formula",
       "executes": true,
       "permissions": {
@@ -287,7 +287,7 @@
       "type": "domain-card",
       "version": "0.4.0",
       "core": ">=0.4 <0.5",
-      "description": " v                                              -              /  /  /         y-             y,      -                  ,     w   v            ,   -  y v        y.",
+      "description": "Evidence rules for sanctions and compliance fact-checking: OFAC/EU/UK/UN primary-list hierarchy, cross-check requirements, allow_invariant=false, 90-day volatility.",
       "repo": "https://github.com/Alrevion/second-brain-protocol",
       "executes": false,
       "permissions": {
@@ -318,7 +318,7 @@
       "type": "domain-card",
       "version": "0.4.0",
       "core": ">=0.4 <0.5",
-      "description": " v                                                              /                                ,                 ,     v                     y.",
+      "description": "Evidence rules for probing regional school platforms from parent/student accounts: L3 real probes, clone parameters, and volatile recheck policy.",
       "repo": "https://github.com/Alrevion/second-brain-protocol",
       "executes": false,
       "permissions": {
