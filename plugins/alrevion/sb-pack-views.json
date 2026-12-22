@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-views",
   "name": "sb-pack-views",
   "type": "surface",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "core": ">=0.4 <0.5",
-  "description": "Декларативные Markdown-представления и примеры фильтров для memory и registry через sb search; без JavaScript.",
+  "description": "Declarative Markdown views and filter examples for memory and registry using sb search; no JavaScript.",
   "repo": "https://github.com/Alrevion/sb-pack-views",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.2/sb-pack-views.tar.gz",
-      "sha256": "375ab50ecfe25a5224f2ff2820a86f3a0a057324be2b59f578b291eb0798303f"
+      "url": "https://github.com/Alrevion/sb-pack-views/releases/download/v0.1.3/sb-pack-views.tar.gz",
+      "sha256": "225884b56ceeb4d22681928c2b49616524b387b2d06ed45a66ead149fd6bc1c6"
     }
   }
 }

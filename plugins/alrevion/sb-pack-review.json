@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-review",
   "name": "sb-pack-review",
   "type": "retention",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "core": ">=0.4 <0.5",
-  "description": "Правила и Markdown-очередь повторной проверки volatile-атомов и старых seed; без автоматического удаления.",
+  "description": "Retention rules and a Markdown review queue for volatile atoms and stale seeds; no automatic deletion.",
   "repo": "https://github.com/Alrevion/sb-pack-review",
   "executes": false,
   "permissions": {
@@ -21,8 +21,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.2/sb-pack-review.tar.gz",
-      "sha256": "e8bb8b909f0cad285001c74f2155d2b25fa78e37ab1f207820561a138fca82b0"
+      "url": "https://github.com/Alrevion/sb-pack-review/releases/download/v0.1.3/sb-pack-review.tar.gz",
+      "sha256": "d587b6ccd19e16cf01deb1c7d84a6c6576accac7aa5afb075e030bee0b1e26a9"
     }
   }
 }

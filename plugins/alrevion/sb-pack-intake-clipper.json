@@ -2,9 +2,9 @@
   "id": "alrevion/sb-pack-intake-clipper",
   "name": "sb-intake-clipper",
   "type": "intake",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "core": ">=0.4 <0.5",
-  "description": "Raw-first intake для исходных клипов и заметок: raw/<domain>/ и staging; без облачной обработки.",
+  "description": "Raw-first intake for original clips and notes under raw/<domain>/ and staging; no cloud processing.",
   "repo": "https://github.com/Alrevion/sb-pack-intake-clipper",
   "executes": false,
   "permissions": {
@@ -24,8 +24,8 @@
   "verified": true,
   "downloads": {
     "any": {
-      "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.2/sb-pack-intake-clipper.tar.gz",
-      "sha256": "6d1dcc13c494da174756605b2107d95f94a1cd977c3c282b711de4453f775ff8"
+      "url": "https://github.com/Alrevion/sb-pack-intake-clipper/releases/download/v0.1.3/sb-pack-intake-clipper.tar.gz",
+      "sha256": "0c53ffed589a0a2ebfa2c7299c4a85332484ef0b1ccafb401f6e9793dae8f780"
     }
   }
 }
