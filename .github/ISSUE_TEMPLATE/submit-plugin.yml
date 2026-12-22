@@ -1,5 +1,5 @@
 name: Submit a plugin
-description: Add your SB plugin or pack to the official plugin registry (no Git required).
+description: Add your SBP plugin or pack to the official plugin registry (no Git required).
 title: "[Plugin]: "
 labels: ["plugin-submission"]
 body:

@@ -1,6 +1,6 @@
-# SB Plugin Registry
+# SBP Plugin Registry
 
-Official plugin & pack catalog for **[SB — Second Brain Protocol](https://github.com/Alrevion/second-brain-protocol)**.
+Official plugin & pack catalog for **[SBP — Second Brain Protocol](https://github.com/Alrevion/second-brain-protocol)** (CLI: `sb`).
 
 **Built into `sb` by default** — no extra install needed:
 

@@ -1,4 +1,4 @@
-# Contributing a Plugin to SB Registry
+# Contributing a Plugin to SBP Registry
 
 ## Minimum checklist
 1. Host your plugin in a public GitHub repo with a valid `pack.json` and `plugin.json` (passes `sb check`).
