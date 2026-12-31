@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:52:58Z",
+  "generated_at": "2026-12-31T12:20:22Z",
   "warning": "Auto-discovered unverified repositories tagged topic:sbp-plugin. Inspect code, license, and permissions before installing.",
   "count": 0,
   "plugins": []
